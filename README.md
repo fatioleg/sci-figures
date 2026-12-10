@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="docs/mphyschem_logo.png" alt="MPhysChem Lab" width="76" />&nbsp;&nbsp;&nbsp;<img src="docs/cemol_logo.png" alt="CEMOL — Centro de Estabilidade Biomolecular do Cerrado" width="76" />
+
+</div>
+
 # sci-figures
 
 > **Figuras por especificação, não por desenho.** Uma skill do [Claude Code](https://claude.com/claude-code)
@@ -94,3 +100,15 @@ estiverem instaladas, os testes são pulados e o motivo aparece na saída.
 ## Licença
 
 MIT. Veja [LICENSE](LICENSE).
+
+---
+
+<div align="center">
+
+<img src="docs/mphyschem_logo.png" alt="MPhysChem Lab" width="120" />&nbsp;&nbsp;&nbsp;<img src="docs/cemol_logo.png" alt="CEMOL — Centro de Estabilidade Biomolecular do Cerrado" width="120" />
+
+<br />
+
+**MPhysChem Lab** · **CEMOL — Centro de Estabilidade Biomolecular do Cerrado (UEG)**
+
+</div>
